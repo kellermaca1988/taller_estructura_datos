@@ -30,7 +30,7 @@ class _ListaScreenState extends State<ListaScreen> {
   // ✅ LISTA: estructura de datos principal
   final List<String> lista = [];
 
-  String _resultado = 'Presiona una operación para ver el resultado aquí.';
+  String _resultado = 'Presiona una operación para ver el resultado aquí. lo que sea ';
 
   void _setResultado(String msg) => setState(() => _resultado = msg);
 
